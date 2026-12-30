@@ -1,0 +1,33 @@
+{
+ "name": "Falda",
+ "short_name": "Falda",
+ "description": "Gli esercizi di geotecnica, risolti col metodo del corso.",
+ "lang": "it",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#dcebf0",
+ "theme_color": "#dcebf0",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icona-piena-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
