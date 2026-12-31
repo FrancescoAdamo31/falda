@@ -1,7 +1,7 @@
 {
  "name": "Falda",
  "short_name": "Falda",
- "description": "Gli esercizi di geotecnica, risolti col metodo del corso.",
+ "description": "Dai dati della traccia ai risultati, passaggio per passaggio: gli esercizi di geotecnica.",
  "lang": "it",
  "id": "./",
  "start_url": "./",

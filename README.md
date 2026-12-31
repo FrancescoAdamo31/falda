@@ -1,6 +1,6 @@
 # Falda
 
-Gli esercizi di geotecnica, risolti col metodo del corso.
+Dai dati della traccia ai risultati, passaggio per passaggio: gli esercizi di geotecnica per chi studia ingegneria civile ed edile.
 
 Apri l'app: https://francescoadamo31.github.io/falda/
 
@@ -11,8 +11,8 @@ Apri l'app: https://francescoadamo31.github.io/falda/
 
 Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quando esce una versione nuova.
 
-## Nota
+## Diritti
 
-Falda aiuta a studiare e a controllare i conti. Confronta sempre i risultati con i tuoi passaggi.
+© 2026 Francesco Adamo. Tutti i diritti riservati. Falda è un'opera personale di Francesco Adamo.
 
-I caratteri Geologica e Unbounded sono distribuiti con licenza SIL Open Font License (cartella `licenze`).
+I caratteri Geologica e Unbounded non fanno parte dell'opera: sono distribuiti con licenza SIL Open Font License (cartella `licenze`).
