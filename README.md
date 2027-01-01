@@ -1,6 +1,10 @@
 # Falda
 
-Dai dati della traccia ai risultati, passaggio per passaggio: gli esercizi di geotecnica per chi studia ingegneria civile ed edile.
+Un simulatore per gli esercizi di geotecnica, per chi studia ingegneria civile ed edile. Metti i dati, guardi se l'opera regge o che danno fa, poi la progetti.
+
+- **Verifica:** hai già una paratia, un muro o uno scavo. Falda fa i conti e ti mostra cosa succede.
+- **Progetta:** parti dai dati e fai le scelte. Falda risolve le equazioni; se sbagli, lo vedi dalla simulazione.
+- **Tutti i calcoli:** il formulario completo, passaggio per passaggio.
 
 Apri l'app: https://francescoadamo31.github.io/falda/
 
@@ -11,8 +15,17 @@ Apri l'app: https://francescoadamo31.github.io/falda/
 
 Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quando esce una versione nuova.
 
+## Versioni
+
+| Versione | Cosa cambia |
+|---|---|
+| 0.2.0 | Simulatore con Verifica e Progetta: paratia, muro, filtrazione, tensioni |
+| 0.1.0 | Calcoli passaggio per passaggio, grafici da interrogare |
+
+Ogni versione resta salvata in un ramo con il suo numero, per esempio `v0.1.0`.
+
 ## Diritti
 
 © 2026 Francesco Adamo. Tutti i diritti riservati. Falda è un'opera personale di Francesco Adamo.
 
-I caratteri Geologica e Unbounded non fanno parte dell'opera: sono distribuiti con licenza SIL Open Font License (cartella `licenze`).
+I caratteri Geologica, Unbounded e Routed Gothic non fanno parte dell'opera: sono distribuiti con licenza SIL Open Font License (cartella `licenze`).
