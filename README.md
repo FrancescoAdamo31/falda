@@ -4,7 +4,7 @@ Un simulatore per gli esercizi di geotecnica, per chi studia ingegneria civile e
 
 - **Verifica:** hai già una paratia, un muro o uno scavo. Falda fa i conti e ti mostra cosa succede.
 - **Progetta:** parti dai dati e fai le scelte. Falda risolve le equazioni; se sbagli, lo vedi dalla simulazione.
-- **Tutti i calcoli:** il formulario completo, passaggio per passaggio.
+- **Calcolatore:** tutti gli esercizi, passaggio per passaggio. Dallo stesso esercizio si passa alla simulazione.
 
 Apri l'app: https://francescoadamo31.github.io/falda/
 
@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.4.0 | Schermata iniziale con Simulatore e Calcolatore, stessa grafica, dati che passano dall'uno all'altro, tensioni con lo scavo che scoppia |
 | 0.3.0 | Cedimenti: una casa su un rilevato, quanto scende, quando si crepa, quanto aspettare |
 | 0.2.0 | Simulatore con Verifica e Progetta: paratia, muro, filtrazione, tensioni |
 | 0.1.0 | Calcoli passaggio per passaggio, grafici da interrogare |
