@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.10.0 | Veste da programma tecnico: carattere unico Segoe UI, barra dei menu con annulla e ripeti, riga di stato, finestra di avvio con la versione, pannello a sezioni |
 | 0.9.2 | La stessa veste anche nelle pagine di scelta e nei dettagli di simulatore e calcolatore, con passaggi morbidi tra una schermata e l'altra |
 | 0.9.1 | Schermata iniziale più asciutta: inizia, recenti, esempi |
 | 0.9.0 | Schermata iniziale nuova: crei, apri un file, riprendi gli ultimi lavori che si salvano da soli, oppure parti da un esempio |
@@ -38,4 +39,4 @@ Ogni versione resta salvata in un ramo con il suo numero, per esempio `v0.1.0`.
 
 © 2026 Francesco Adamo. Tutti i diritti riservati. Falda è un'opera personale di Francesco Adamo.
 
-I caratteri Geologica, Unbounded e Routed Gothic non fanno parte dell'opera: sono distribuiti con licenza SIL Open Font License (cartella `licenze`).
+I testi usano Segoe UI, il carattere di Windows, quando c'è sul dispositivo. I caratteri Selawik, Open Sans, Unbounded e STIX Two non fanno parte dell'opera: sono distribuiti con licenza SIL Open Font License (cartella `licenze`).
