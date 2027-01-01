@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.7.0 | Una grafica sola: terreno vero in sezione, tutto il resto disegnato. Ogni simbolo e ogni risultato si clicca e si spiega. Scelta con l’anteprima di ogni esercizio |
 | 0.6.0 | Pendii: piove, la falda sale e lo strato frana sulla strada; quanto abbassarla con i dreni. Testata unica, scelta dal cantiere anche nel Simulatore |
 | 0.5.0 | Fondazioni: un silo su un plinto che si ribalta quando il terreno cede. La scelta dell'esercizio nel Calcolatore è un cantiere |
 | 0.4.0 | Schermata iniziale con Simulatore e Calcolatore, stessa grafica, dati che passano dall'uno all'altro, tensioni con lo scavo che scoppia |
