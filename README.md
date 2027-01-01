@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.9.1 | Schermata iniziale più asciutta: inizia, recenti, esempi |
 | 0.9.0 | Schermata iniziale nuova: crei, apri un file, riprendi gli ultimi lavori che si salvano da soli, oppure parti da un esempio |
 | 0.8.1 | Relazione in PDF impaginata come un articolo scientifico: sommario, dati, metodo con le formule numerate, risultati, figure al tratto e riferimenti |
 | 0.8.0 | Prove di laboratorio: il provino sotto la pressa si rompe quando il cerchio di Mohr tocca la retta. Da due provini ricavi c′ e φ′ e prevedi il terzo. Menu File: salvi il lavoro, lo mandi con un link, lo esporti in Excel con le formule e i grafici, lo stampi. Terreno a tutta larghezza |
