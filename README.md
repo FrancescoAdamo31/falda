@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.3.0 | Cedimenti: una casa su un rilevato, quanto scende, quando si crepa, quanto aspettare |
 | 0.2.0 | Simulatore con Verifica e Progetta: paratia, muro, filtrazione, tensioni |
 | 0.1.0 | Calcoli passaggio per passaggio, grafici da interrogare |
 
