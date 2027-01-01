@@ -1,5 +1,5 @@
 // Falda: con internet prende sempre l'ultima versione, senza internet usa la copia salvata
-const C="falda-5",F=["./","calcoli/","manifest.webmanifest","icona-192.png","icona-512.png"];
+const C="falda-6",F=["./","calcoli/","manifest.webmanifest","icona-192.png","icona-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!=C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);if(r.method!="GET"||u.origin!=location.origin||u.pathname.endsWith("versione.json"))return;

@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.6.0 | Pendii: piove, la falda sale e lo strato frana sulla strada; quanto abbassarla con i dreni. Testata unica, scelta dal cantiere anche nel Simulatore |
 | 0.5.0 | Fondazioni: un silo su un plinto che si ribalta quando il terreno cede. La scelta dell'esercizio nel Calcolatore è un cantiere |
 | 0.4.0 | Schermata iniziale con Simulatore e Calcolatore, stessa grafica, dati che passano dall'uno all'altro, tensioni con lo scavo che scoppia |
 | 0.3.0 | Cedimenti: una casa su un rilevato, quanto scende, quando si crepa, quanto aspettare |
