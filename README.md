@@ -10,7 +10,7 @@ Apri l'app: https://francescoadamo31.github.io/falda/
 
 ## Come si installa
 
-- **Computer e Android:** apri il link e premi "Installa l'app".
+- **Computer e Android:** apri il link e premi "Installa" in alto (sul telefono scorri la barra).
 - **iPhone:** apri il link in Safari, premi Condividi e poi "Aggiungi alla schermata Home".
 
 Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quando esce una versione nuova.
