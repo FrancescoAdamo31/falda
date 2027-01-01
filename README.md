@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.9.2 | La stessa veste anche nelle pagine di scelta e nei dettagli di simulatore e calcolatore, con passaggi morbidi tra una schermata e l'altra |
 | 0.9.1 | Schermata iniziale più asciutta: inizia, recenti, esempi |
 | 0.9.0 | Schermata iniziale nuova: crei, apri un file, riprendi gli ultimi lavori che si salvano da soli, oppure parti da un esempio |
 | 0.8.1 | Relazione in PDF impaginata come un articolo scientifico: sommario, dati, metodo con le formule numerate, risultati, figure al tratto e riferimenti |
