@@ -1,33 +1,43 @@
 {
- "name": "Falda",
- "short_name": "Falda",
- "description": "Metti i dati, guardi se l’opera regge o crolla, poi la progetti: gli esercizi di geotecnica.",
- "lang": "it",
- "id": "./",
- "start_url": "./",
- "scope": "./",
- "display": "standalone",
- "background_color": "#ffffff",
- "theme_color": "#ffffff",
- "categories": [
-  "education"
- ],
- "icons": [
-  {
-   "src": "icona-192.png",
-   "sizes": "192x192",
-   "type": "image/png"
-  },
-  {
-   "src": "icona-512.png",
-   "sizes": "512x512",
-   "type": "image/png"
-  },
-  {
-   "src": "icona-piena-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "maskable"
-  }
- ]
+  "name": "Falda",
+  "short_name": "Falda",
+  "description": "Metti i dati, guardi se l’opera regge o crolla, poi la progetti: gli esercizi di geotecnica.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icona-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icona-piena-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/x-falda": [
+          ".falda"
+        ]
+      }
+    }
+  ]
 }

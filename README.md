@@ -19,6 +19,7 @@ Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quan
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.8.0 | Prove di laboratorio: il provino sotto la pressa si rompe quando il cerchio di Mohr tocca la retta. Da due provini ricavi c′ e φ′ e prevedi il terzo. Menu File: salvi il lavoro, lo mandi con un link, lo esporti in Excel con le formule e i grafici, lo stampi. Terreno a tutta larghezza |
 | 0.7.0 | Una grafica sola: terreno vero in sezione, tutto il resto disegnato. Ogni simbolo e ogni risultato si clicca e si spiega. Scelta con l’anteprima di ogni esercizio |
 | 0.6.0 | Pendii: piove, la falda sale e lo strato frana sulla strada; quanto abbassarla con i dreni. Testata unica, scelta dal cantiere anche nel Simulatore |
 | 0.5.0 | Fondazioni: un silo su un plinto che si ribalta quando il terreno cede. La scelta dell'esercizio nel Calcolatore è un cantiere |
