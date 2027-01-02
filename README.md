@@ -13,12 +13,15 @@ Apri l'app: https://francescoadamo31.github.io/falda/
 - **Computer e Android:** apri il link e premi "Installa" in alto (sul telefono scorri la barra).
 - **iPhone:** apri il link in Safari, premi Condividi e poi "Aggiungi alla schermata Home".
 
+Falda fa parte della stessa collana di [Trave](https://francescoadamo31.github.io/trave/) e [Stima](https://francescoadamo31.github.io/stima/).
+
 Dopo la prima apertura funziona anche senza internet, e si aggiorna da sola quando esce una versione nuova.
 
 ## Versioni
 
 | Versione | Cosa cambia |
 |---|---|
+| 0.10.1 | Ambito d’uso spiegato meglio nella finestra di avvio, nei crediti e nella guida |
 | 0.10.0 | Veste da programma tecnico: carattere unico Segoe UI, barra dei menu con annulla e ripeti, riga di stato, finestra di avvio con la versione, pannello a sezioni |
 | 0.9.2 | La stessa veste anche nelle pagine di scelta e nei dettagli di simulatore e calcolatore, con passaggi morbidi tra una schermata e l'altra |
 | 0.9.1 | Schermata iniziale più asciutta: inizia, recenti, esempi |
